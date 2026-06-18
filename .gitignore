@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+env/
+.env
+.venv
+venv/
+ENV/
+
+# Databases
+*.sqlite3
+db.sqlite
+db.sqlite3
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node (scratch tooling only)
+node_modules/
+
+# Scratch / working files
+scratch/
